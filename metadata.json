@@ -1,0 +1,9 @@
+{
+  "name": "SwiftCare Connect",
+  "description": "AI-Powered Emergency Response & Smart Hospital Coordination platform for SIH 2026. One Emergency, One Live Record, Every Responder Connected.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
